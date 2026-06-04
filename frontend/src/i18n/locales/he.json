@@ -1,0 +1,101 @@
+{
+  "app": {
+    "title": "ניהול פוליסות ביטוח",
+    "subtitle": "מערכת AI לניהול פוליסות"
+  },
+  "nav": {
+    "dashboard": "לוח בקרה",
+    "policies": "פוליסות",
+    "tasks": "משימות",
+    "renewals": "חידושים"
+  },
+  "dashboard": {
+    "activePolicies": "פוליסות פעילות",
+    "upcomingRenewals": "חידושים קרובים",
+    "openTasks": "משימות פתוחות",
+    "recommendations": "המלצות",
+    "daysLeft": "ימים"
+  },
+  "policies": {
+    "title": "פוליסות",
+    "addPolicy": "הוסף פוליסה",
+    "name": "שם הפוליסה",
+    "policyNumber": "מספר פוליסה",
+    "insurer": "חברת ביטוח",
+    "type": "סוג ביטוח",
+    "renewalDate": "תאריך חידוש",
+    "premium": "פרמיה חודשית",
+    "status": "סטטוס",
+    "types": {
+      "car": "ביטוח רכב",
+      "health": "ביטוח בריאות",
+      "home": "ביטוח דירה",
+      "life": "ביטוח חיים"
+    },
+    "statuses": {
+      "active": "פעיל",
+      "expired": "פג תוקף",
+      "pending": "ממתין"
+    },
+    "uploadDocument": "העלאת מסמך",
+    "analyze": "ניתוח פוליסה",
+    "noPolicies": "אין פוליסות עדיין. לחץ על \"הוסף פוליסה\" להתחלה.",
+    "created": "פוליסה נוצרה בהצלחה",
+    "deleted": "פוליסה נמחקה"
+  },
+  "tasks": {
+    "title": "משימות",
+    "status": {
+      "open": "פתוח",
+      "done": "הושלם",
+      "dismissed": "נדחה"
+    },
+    "types": {
+      "renewal": "חידוש",
+      "review": "סקירה",
+      "followup": "מעקב"
+    },
+    "noTasks": "אין משימות פתוחות",
+    "markDone": "סמן כהושלם",
+    "dismiss": "דחה"
+  },
+  "analysis": {
+    "title": "ניתוח פוליסה",
+    "analyzing": "מנתח...",
+    "inputLabel": "תוכן הפוליסה",
+    "inputPlaceholder": "הדבק כאן את תוכן הפוליסה לניתוח...",
+    "submit": "נתח פוליסה",
+    "results": {
+      "policyType": "סוג פוליסה",
+      "renewalDate": "תאריך חידוש",
+      "coverageSummary": "סיכום כיסוי",
+      "duplicates": "כפילויות אפשריות",
+      "recommendations": "המלצות",
+      "tasks": "משימות שנוצרו"
+    },
+    "noResults": "לא בוצע ניתוח עדיין",
+    "success": "הניתוח הושלם בהצלחה"
+  },
+  "forms": {
+    "save": "שמור",
+    "cancel": "ביטול",
+    "delete": "מחק",
+    "edit": "עריכה",
+    "confirm": "אישור",
+    "required": "שדה חובה"
+  },
+  "common": {
+    "loading": "טוען...",
+    "error": "שגיאה",
+    "success": "הצלחה",
+    "currency": "₪"
+  },
+  "errors": {
+    "notFound": "לא נמצא",
+    "serverError": "שגיאת שרת. נסה שוב.",
+    "required": "שדה חובה",
+    "invalidDate": "תאריך לא תקין",
+    "fileTooLarge": "הקובץ גדול מדי (מקסימום 10MB)",
+    "invalidFileType": "סוג קובץ לא נתמך"
+  }
+}
