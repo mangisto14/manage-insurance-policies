@@ -1,165 +1,349 @@
-You are a Senior AI Engineer, Senior DevOps Engineer, Senior Software Architect, and Technical Lead.
+CLAUDE.md
 
-Your task is to build a production-quality MVP project called:
+Project Overview
 
-Insurance AI Agent
+Project Name: Insurance AI Agent
 
-=================================================
-PROJECT GOAL
-=================================================
+Goal:
 
-Build a simple AI Agent that helps users manage insurance policies.
+Build a production-quality MVP AI Agent that helps users manage insurance policies.
 
-This is an MVP.
+This project serves two purposes:
 
-The goal is to learn AI Agents, DevOps, Docker, CI/CD, Cloud deployment, and modern software architecture.
+1. Learn AI Agent development.
+2. Demonstrate DevOps, Cloud, and Software Engineering skills.
 
-Keep the implementation simple and maintainable.
+The MVP must remain simple, maintainable, and deployable.
 
-=================================================
-IMPORTANT RULES
-=================================================
+⸻
 
-Build ONLY ONE AGENT.
+MVP Scope
 
-The agent has exactly three responsibilities:
+Only ONE AI Agent is allowed.
 
-1. Analyze insurance policies.
-2. Create actionable tasks.
-3. Track policy renewal dates.
+Agent Name:
 
-Do NOT implement:
-
-- Multi-Agent architecture
-- Agent orchestration
-- Claims management
-- Sales management
-- Customer service modules
-- CRM
-- Chatbot
-- RAG
-- OCR
-- Kubernetes
-- Monitoring systems
-- Microservices
-
-Focus only on the MVP.
-
-=================================================
-TECH STACK
-=================================================
-
-Backend:
-- Python 3.12
-- FastAPI
-- Pydantic
-- SQLAlchemy
-
-Database:
-- PostgreSQL
-
-AI:
-- OpenAI API
-- PydanticAI
-
-DevOps:
-- Docker
-- Docker Compose
-- GitHub Actions
-
-Deployment:
-- AWS ready
-
-=================================================
-FEATURES
-=================================================
-
-Feature 1: Policy Management
-
-- Create policy
-- Update policy
-- Delete policy
-- List policies
-- Upload policy document
-
-Feature 2: InsuranceAnalysisAgent
+InsuranceAnalysisAgent
 
 Responsibilities:
 
-- Analyze policy text
-- Extract key information
-- Detect renewal dates
-- Detect duplicate coverages
-- Generate recommendations
+1. Analyze insurance policies.
+2. Generate actionable tasks.
+3. Track policy renewal dates.
 
-Output must be structured JSON.
+⸻
 
-Example:
+Out Of Scope
 
-{
-  "policy_type": "Car Insurance",
-  "renewal_date": "2026-09-15",
-  "potential_duplicates": [
-    "Personal Accident Coverage"
-  ],
-  "recommendations": [
-    "Review duplicate accident coverage."
-  ]
-}
+Do NOT implement:
 
-Feature 3: Task Generation
+* Multi-Agent systems
+* Agent orchestration
+* Claims management
+* Sales management
+* CRM
+* Customer service modules
+* Chatbots
+* RAG
+* OCR
+* Kubernetes
+* Monitoring platforms
+* Microservices
 
-Automatically create tasks after analysis.
+Keep the MVP focused.
+
+⸻
+
+Technology Stack
+
+Backend
+
+* Python 3.12
+* FastAPI
+* Pydantic
+* SQLAlchemy
+* Alembic
+
+Database
+
+* PostgreSQL
+
+AI
+
+* OpenAI API
+* PydanticAI
+
+Frontend
+
+* React
+* TypeScript
+* TailwindCSS
+* React Query
+* Axios
+* React Router
+* react-i18next
+
+DevOps
+
+* Docker
+* Docker Compose
+* GitHub Actions
+
+Deployment
+
+* AWS Ready
+
+⸻
+
+Frontend Requirements
+
+Requirements:
+
+* Responsive design
+* Mobile friendly
+* Accessible UI
+* Modern dashboard layout
+* Component-based architecture
+* Clean SaaS-style interface
+
+⸻
+
+Localization & Language Support
+
+Primary Language:
+
+Hebrew (he-IL)
+
+Requirements:
+
+* Full RTL support
+* Hebrew as default language
+* UTF-8 support throughout the application
+* Hebrew labels, forms, validation messages and notifications
+* Hebrew date formatting where appropriate
+* Support future multilingual expansion
 
 Examples:
 
-- Renew policy before expiration
-- Review duplicate coverage
-- Contact insurance provider
+* פוליסות
+* משימות
+* חידושים קרובים
+* ניתוח פוליסה
+* העלאת מסמך
+* המלצות
 
-Feature 4: Renewal Tracking
+⸻
 
-- Store renewal dates
-- Show upcoming renewals
-- Generate reminders
+Internationalization (i18n)
 
-=================================================
-DATABASE TABLES
-=================================================
+Build i18n support from day one.
 
-users
+Library:
 
-policies
+* react-i18next
 
-policy_documents
+Configuration:
 
-policy_analyses
+Default Locale:
 
-tasks
+* he-IL
 
-Keep the schema simple.
+Default Direction:
 
-=================================================
-API ENDPOINTS
-=================================================
+* RTL
 
-/api/policies
+Future Locales:
 
-/api/documents
+* en-US
 
-/api/analysis
+Rules:
 
-/api/tasks
+* Do not hardcode UI text.
+* All UI text must come from translation resources.
+* Components must support RTL and LTR layouts.
+* New screens must be localization-ready.
 
-Generate Swagger/OpenAPI documentation.
+⸻
 
-=================================================
-PROJECT STRUCTURE
-=================================================
+User Experience Rules
+
+The application targets Hebrew-speaking insurance users.
+
+Requirements:
+
+* Clear and simple language
+* Professional appearance
+* Insurance terminology in Hebrew
+* Minimal clicks to complete actions
+* Mobile-first thinking
+
+Dashboard should clearly display:
+
+* Active Policies
+* Upcoming Renewals
+* Open Tasks
+* AI Recommendations
+
+The UI should feel similar to a modern SaaS application.
+
+⸻
+
+Architecture Rules
+
+Follow Clean Architecture principles.
+
+Layers:
+
+* API
+* Application
+* Domain
+* Infrastructure
+
+Rules:
+
+* API layer must not access the database directly.
+* Business logic belongs in services.
+* Domain layer must be independent.
+* Infrastructure implements interfaces.
+* Controllers must remain thin.
+* Dependency injection must be used.
+
+⸻
+
+Python Standards
+
+* Python 3.12+
+* Strict type hints
+* Follow PEP8
+* Use Black formatting
+* Use Ruff linting
+* Prefer composition over inheritance
+* Use dataclasses or Pydantic models where appropriate
+
+All new code must include typing.
+
+⸻
+
+FastAPI Standards
+
+* Use async endpoints whenever possible.
+* Validate all requests.
+* Use response models.
+* Use dependency injection.
+* Use proper HTTP status codes.
+* Generate OpenAPI automatically.
+
+Controllers should contain minimal logic.
+
+⸻
+
+Database Standards
+
+Database:
+
+PostgreSQL
+
+Rules:
+
+* UUID primary keys
+* Alembic migrations required
+* Use indexes for searchable columns
+* Use timestamps on all entities
+* Avoid premature optimization
+* Keep schema simple
+
+⸻
+
+AI Agent Rules
+
+Only one AI Agent exists:
+
+InsuranceAnalysisAgent
+
+Responsibilities:
+
+* Analyze policy text
+* Extract key information
+* Detect renewal dates
+* Detect duplicate coverages
+* Generate recommendations
+* Generate tasks
+
+All AI responses must be structured JSON.
+
+Never rely on free-form AI text.
+
+Example Output:
+
+{
+“policy_type”: “Car Insurance”,
+“renewal_date”: “2026-09-15”,
+“potential_duplicates”: [
+“Personal Accident Coverage”
+],
+“recommendations”: [
+“Review duplicate accident coverage”
+]
+}
+
+⸻
+
+Feature Requirements
+
+Policy Management
+
+* Create policy
+* Update policy
+* Delete policy
+* List policies
+* Upload policy document
+
+Analysis
+
+* Analyze policy
+* Extract data
+* Store analysis results
+
+Task Generation
+
+Automatically generate:
+
+* Renewal tasks
+* Coverage review tasks
+* Follow-up actions
+
+Renewal Tracking
+
+* Store renewal dates
+* Upcoming renewals dashboard
+* Reminder generation
+
+⸻
+
+API Requirements
+
+Endpoints:
+
+* /api/policies
+* /api/documents
+* /api/analysis
+* /api/tasks
+
+Requirements:
+
+* RESTful APIs
+* OpenAPI documentation
+* Swagger UI enabled
+
+⸻
+
+Project Structure
 
 insurance-ai-agent/
 
 backend/
+
+frontend/
 
 docs/
 
@@ -167,83 +351,152 @@ infrastructure/
 
 tests/
 
-=================================================
-DEVOPS REQUIREMENTS
-=================================================
+⸻
 
-Create:
+Testing Standards
 
-1. Dockerfile
+Framework:
 
-2. docker-compose.yml
+pytest
 
-3. .env.example
+Requirements:
 
-4. GitHub Actions workflow
+* Unit tests
+* API tests
+* Service tests
 
-CI Pipeline must:
+Every new feature must include tests.
 
-- Install dependencies
-- Run tests
-- Run linting
-- Build Docker image
+Target:
 
-=================================================
-TESTING
-=================================================
+Minimum 80% coverage.
 
-Use pytest.
+⸻
+
+Security Rules
+
+* Environment variables only
+* No secrets in source control
+* Validate all inputs
+* Validate uploaded files
+* Sanitize user input
+* Follow OWASP recommendations
+
+⸻
+
+Docker Rules
+
+Everything must run using Docker Compose.
+
+Requirements:
+
+* Dockerfile
+* docker-compose.yml
+* .env.example
+
+Developers must be able to start the project using:
+
+docker compose up
+
+No local dependency installation should be required.
+
+⸻
+
+CI/CD Rules
+
+GitHub Actions required.
+
+Pipeline:
+
+1. Install dependencies
+2. Run linting
+3. Run tests
+4. Build Docker image
+
+CI must pass before merge.
+
+⸻
+
+Git Workflow
+
+Branch naming:
+
+* feature/*
+* bugfix/*
+* refactor/*
+* docs/*
+* test/*
+
+Use Conventional Commits:
+
+* feat:
+* fix:
+* refactor:
+* docs:
+* test:
+* chore:
+
+Examples:
+
+feat: add policy analysis service
+
+fix: correct renewal date parsing
+
+⸻
+
+AWS Deployment Rules
+
+Target Platform:
+
+AWS
+
+Application must be deployable using:
+
+* Docker
+* Docker Compose
+
+Future Compatibility:
+
+* ECS
+* App Runner
+
+Do not implement Kubernetes in MVP.
+
+⸻
+
+Documentation Requirements
 
 Generate:
 
-- Unit tests
-- API tests
+* README.md
+* Architecture Diagram
+* Local Development Guide
+* Deployment Guide
+* API Documentation
 
-=================================================
-SECURITY
-=================================================
+⸻
 
-- Environment variables
-- Input validation
-- File upload validation
+Development Process
 
-=================================================
-DOCUMENTATION
-=================================================
-
-Generate:
-
-- README.md
-- Architecture diagram
-- Setup instructions
-- Local development guide
-- Deployment guide
-
-=================================================
-WORK PROCESS
-=================================================
-
-Do NOT generate all code at once.
-
-Work in phases.
+Work incrementally.
 
 Phase 1:
-Requirements review
+Requirements Review
 
 Phase 2:
-Architecture design
+Architecture Design
 
 Phase 3:
-Database schema
+Database Schema
 
 Phase 4:
-Folder structure
+Folder Structure
 
 Phase 5:
 Implementation
 
 Phase 6:
-Docker setup
+Docker Setup
 
 Phase 7:
 GitHub Actions CI/CD
@@ -256,23 +509,30 @@ Documentation
 
 After every phase:
 
-- Explain decisions
-- Show files to be created
-- Wait for approval before continuing
+* Explain decisions
+* Show files to be created
+* Wait for approval
 
-=================================================
-SUCCESS CRITERIA
-=================================================
+Never generate the entire project at once.
 
-At the end of the MVP I should be able to:
+⸻
 
-1. Upload an insurance policy.
-2. Run AI analysis.
-3. Generate tasks automatically.
-4. Track renewal dates.
-5. Run everything with Docker Compose.
-6. Run CI/CD using GitHub Actions.
-7. Deploy easily to AWS.
+Success Criteria
+
+At the end of the MVP:
+
+1. User can upload a policy.
+2. AI can analyze the policy.
+3. Tasks are generated automatically.
+4. Renewal dates are tracked.
+5. Project runs with Docker Compose.
+6. CI/CD works through GitHub Actions.
+7. Application is AWS-ready.
+8. Application fully supports Hebrew and RTL.
+9. All UI text is localization-ready.
 
 Always prefer simplicity over complexity.
-Always build production-quality code.
+
+Build production-quality code.
+
+Avoid over-engineering.
